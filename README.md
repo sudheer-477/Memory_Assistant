@@ -22,3 +22,5 @@ Ask questions, do calculations, check weather — it remembers everything.
 ## How Memory Works
 Session 1 → chat → memory saved to memory.json
 Session 2 → loads memory.json → remembers everything
+##  Live Demo
+https://memoryassistant.streamlit.app/
